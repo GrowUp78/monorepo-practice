@@ -1,0 +1,26 @@
+{
+  "name": "cesium-project",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.5.24"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "cesium": "^1.137.0",
+    "sass-embedded": "^1.97.3",
+    "vite": "npm:rolldown-vite@7.2.5",
+    "vite-plugin-cesium": "^1.2.23"
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "npm:rolldown-vite@7.2.5"
+    }
+  }
+}
